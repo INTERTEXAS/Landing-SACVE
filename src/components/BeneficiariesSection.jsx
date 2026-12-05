@@ -1,7 +1,5 @@
 import React from 'react';
 
-/* Client video slot: place the final MP4 at public/media/beneficiarios.mp4
-   and an optional poster frame at public/media/beneficiarios-poster.jpg */
 export default function BeneficiariesSection() {
   return (
     <section className="section bg-mist" id="beneficiarios" aria-labelledby="beneficiarios-h">
@@ -18,18 +16,16 @@ export default function BeneficiariesSection() {
           </div>
         </div>
 
-        {/* Client slot: public/media/beneficiarios.mp4 */}
         <div className="video-slot">
-          <video
+          <iframe
             className="video-slot__media"
-            controls
-            playsInline
-            preload="metadata"
-            poster="/share.jpg"
+            src="https://www.youtube.com/embed/7e8OX3BHSk8"
+            title="Video de testimonios de beneficiarios de SACVE UNID"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
             aria-label="Video de testimonios de beneficiarios de SACVE UNID"
-          >
-            <source src="/media/beneficiarios.mp4" type="video/mp4" />
-          </video>
+          />
         </div>
       </div>
     </section>
