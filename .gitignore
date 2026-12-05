@@ -1,8 +1,12 @@
 node_modules/
 dist/
+.vercel/
 .taste-skill/
 shots/
 .env
 .env.*
 .DS_Store
 Thumbs.db
+
+
+.vercel

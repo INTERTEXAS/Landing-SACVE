@@ -280,8 +280,8 @@
   #vistas .panel { --p-h: 320px; }
 }
 @media (max-width: 639px) {
-  #vistas .panel { --p-h: 300px; }
-  #vistas .stage { padding: 16px; }
+  #vistas .panel { --p-h: 250px; }
+  #vistas .stage { padding: 12px; }
   #vistas .ui-chat__day { display: none; }
 }
 
@@ -327,6 +327,7 @@
 /* Beneficiarios video slot */
 #beneficiarios.bg-mist {
   display: block;
+  min-height: 100svh;
 }
 .video-slot {
   margin-top: var(--s-7);
@@ -350,6 +351,22 @@
 /* Creadores section */
 .creators-grid {
   margin-top: var(--s-7);
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  #creadores .creators-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  #creadores .creators-grid > .creator-card {
+    grid-column: auto / span 1;
+  }
+}
+@media (max-width: 639px) {
+  #creadores .creator-card__media {
+    aspect-ratio: 4 / 3;
+  }
+  #creadores .creator-card__body {
+    padding: 16px 18px;
+  }
 }
 .creator-card {
   background: #ffffff;
